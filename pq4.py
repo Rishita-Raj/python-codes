@@ -1,9 +1,10 @@
-word = "donkey"
+def divisible5(n):
+    if(n%5 == 0):
+        return True
+    return False
 
-with open("file.txt", "r") as f:
-    content = f.read()
-    
-contentNew = content.replace(word, "######")
+a  = [1,2,34234,53,6234235,64343, 65,754,45,55]
 
-with open("file.txt", "w") as f:
-    f.write(contentNew)
+f = list(filter(divisible5, a))
+print(f)
+

@@ -1,8 +1,12 @@
-# pip install pyjokes
+def myFunc():
+    print("Hello world!")
 
-import pyjokes
 
-# this prints a random jokes
 
-joke = pyjokes.get_joke()
-print(joke)
+if __name__ == "__main__":
+    # If this code is directly executed by running the file its present in
+    print("We are directly running this code")
+    myFunc()
+    print(__name__)
+    
+    

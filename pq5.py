@@ -1,14 +1,10 @@
+from functools import reduce
+l  = [111, 2, 65, 5553, 635, 65, 74, 45,55]
 
-words = ["donkey", "nerd", "ganda"]
 
-with open("file.txt", "r") as f:
-    content = f.read()
-    
-for word in words:
-    content = content.replace(word, "#" * len(word))
-    
+def greater(a, b):
+    if (a>b):
+        return a 
+    return b
 
-with open("file.txt", "w") as f:
-    f.write(content)
-    
-#individual folder bnte toh saraa txt km krega
+print(reduce(greater, l))

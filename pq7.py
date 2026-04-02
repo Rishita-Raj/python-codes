@@ -1,12 +1,9 @@
+from flask import Flask
 
-def rem(l, word):
-    n = []
-    for item in l:
-        if not(item == word):
-            n.append(item.strip(word))
-        return n
-        
+app = Flask(__name__)
 
-l = ["harry", "rohan", "shubham", "an"]
+@app.route("/")
+def hello_world():
+    return "<p>Hello, World!</p>"
 
-print(rem(l, "an"))
+app.run()
